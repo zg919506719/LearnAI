@@ -1,1 +1,6 @@
-langchain-text-splitters
+langchain-text-splitters~=1.1.1
+chromadb~=1.5.5
+OpenAI~=2.29.0
+# 加载环境变量
+python-dotenv~=1.2.2
+gradio~=6.9.0
